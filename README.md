@@ -1,8 +1,13 @@
-# what is this?
-- Uses shizuku to grant the write secure settings
-- Keeps accessibility on for specific apps
-- Can use the owndroid API to prevent uninstalling/force stopping of those apps
-- Forces you to wait 30 whole seconds inside the app to disable it
+# What is this?
 
+It is a much weaker commitment lock than [curbox](https://curbox.app/docs/reducers/commitment-lock/)'s. It can stop you from bypassing self-control measures from other apps by disabling accessibility; Pair it with other apps for stronger control.
 
-**NOTE**: Was vibecoded with claude.
+It uses shizuku (once) to grant the write secure settings permission, without root.
+
+- Can use the OwnDroid API to prevent uninstalling/force stopping of those apps and itself. (OwnDroid can potentially be activated by Dhizuku without a factory reset)
+- Forces you to wait some (variable) seconds inside the app to disable or modify the settings to be weaker (5-600s). The delay is short on purpose, so this app itself can't lock you out 
+
+**NOTES**: 
+- This doesn't prevent you from going into OwnDroid and uninstalling from there.
+- You can still use ADB to shut it off (unless you disable it, that's an option in OwnDroid anyway)
+- Was vibecoded with claude.

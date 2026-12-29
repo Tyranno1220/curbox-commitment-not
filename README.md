@@ -6,7 +6,7 @@ It uses shizuku (once) to grant the write secure settings permission, without ro
 
 - Can use the OwnDroid API to prevent uninstalling/force stopping of those apps and itself. (OwnDroid can potentially be activated by Dhizuku without a factory reset)
 - Forces you to wait some (variable) seconds inside the app to disable or modify the settings to be weaker (5-600s). The delay is short on purpose, so this app itself can't lock you out
-- Ok, second part. Shizuku to grant the appear on top and usage data permissions for an app. 
+- Ok, second part. Shizuku to grant the appear on top and usage data permissions for an app. (option to force enable permission in OwnDroid)
 
 **NOTES**: 
 - This doesn't prevent you from going into OwnDroid and uninstalling from there.

@@ -22,4 +22,5 @@ What can it do
 **NOTES**: 
 - OwnDroid can potentially be activated by Dhizuku without a factory reset
 - You can still use ADB to shut it off (unless you disable it, that's an option in OwnDroid anyway)
+- You could switch users (again, that's an option in owndroid)
 - Was vibecoded with claude.

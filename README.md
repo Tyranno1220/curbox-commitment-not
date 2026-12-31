@@ -1,6 +1,6 @@
 # What is this?
 
-It is a less daunting commitment lock than [curbox](https://curbox.app/docs/reducers/commitment-lock/)'s. It can stop you from bypassing self-control measures from other apps by disabling accessibility; Pair it with other apps for stronger control.
+It is a less lengthy (in duration) commitment lock than [curbox](https://curbox.app/docs/reducers/commitment-lock/)'s. It can stop you from bypassing self-control measures from other apps by disabling accessibility; Pair it with other apps for stronger control.
 
 It uses shizuku (once) to grant the write secure settings permission, without root.
 
